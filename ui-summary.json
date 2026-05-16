@@ -1,0 +1,11 @@
+{
+  "title": "割り勘レシート橋",
+  "archetype": "budget_trim",
+  "interaction_model": "keep_cut_switches",
+  "primary_layout": "cart_list_with_budget_sidebar",
+  "result_presentation_style": "budget_meter_and_cut_stack",
+  "palette_motif": "家計コーラル",
+  "main_cta": "予算オーバーのカゴで試す",
+  "intro_variant": "budget_alert",
+  "ui_variant": "budget"
+}
